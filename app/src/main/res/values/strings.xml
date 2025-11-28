@@ -1,0 +1,62 @@
+<resources>
+    <string name="appname">Pr7Homyakov</string>
+    <!-- Экран 1: Регистрация -->
+    <string name="registration">Регистрация</string>
+    <string name="help">Помощь</string>
+    <string name="login">Вход</string>
+    <string name="enter_name">Введите ваше имя</string>
+    <string name="enter_surname">Введите вашу фамилию</string>
+    <string name="enter_phone">Введите ваш контактный номер</string>
+    <string name="register_button">Зарегистрироваться</string>
+    <string name="agree_terms">Согласен(-а) с условиями использования и политикой конфиденциальности</string>
+
+    <!-- Экран 2: Главная -->
+    <string name="name">Иван,</string>
+    <string name="welcome_page">приветствуем в нашем приложении</string>
+    <string name="click">Клик</string>
+    <string name="suggestions">Предложения</string>
+    <string name="moscow">Москва</string>
+    <string name="spb">Санкт-Петербург</string>
+    <string name="novosibirsk">Новосибирск</string>
+    <string name="vladivostok">Владивосток</string>
+    <string name="details">Подробная информация</string>
+
+    <!-- Экран 3: Список пользователей -->
+    <string name="user_robert">Robert Fox</string>
+    <string name="user_albert">Albert Flores</string>
+    <string name="user_kathryn">Kathryn Murphy</string>
+    <string name="user_courtney">Courtney Henry</string>
+    <string name="user_eleanor">Eleanor Pena</string>
+    <string name="user_marvin">Marvin McKinney</string>
+    <string name="user_darlene">Darlene Robertson</string>
+    <string name="user_bessie">Bessie Cooper</string>
+
+    <!-- Дополнительно (если нужно) -->
+    <string name="selection_on">Включено</string>
+    <string name="selection_off">Выключено</string>
+    <string name="selected_moscow">Выбрано: Москва</string>
+    <string name="selected_spb">Выбрано: Санкт-Петербург</string>
+    <string name="selected_novosibirsk">Выбрано: Новосибирск</string>
+    <string name="selected_vladivostok">Выбрано: Владивосток</string>
+
+    <!-- Описания изображений -->
+    <string name="description_tree">Красивое дерево на закате</string>
+    <string name="description_user_1">Портрет мужчины в чёрной футболке</string>
+    <string name="description_user_2">Портрет женщины на голубом фоне</string>
+    <string name="description_user_3">Портрет девушки серый фон</string>
+    <string name="description_user_4">Портрет мужчины в оранжевой рубашке</string>
+    <string name="description_user_5">Девушка в ушах Минни Маус</string>
+    <string name="description_user_6">Мужчина в красной футболке</string>
+    <string name="description_user_7">Robert</string>
+    <string name="description_user_8">Albert</string>
+    <string name="description_user_9">Kathryn</string>
+    <string name="description_user_10">Courtney</string>
+    <string name="description_user_11">Eleanor</string>
+    <string name="description_user_12">Marvin</string>
+    <string name="description_user_13">Darlene</string>
+    <string name="description_user_14">Bessie</string>
+    <string name="description_help_icon">Значок помощи</string>
+    <string name="description_login_icon">Значок входа</string>
+    <string name="description_registration_icon">Значок регистрации</string>
+    <string name="description_avatar_default">Стандартный аватар</string>
+</resources>

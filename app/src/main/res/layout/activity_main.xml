@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/ivHelp2"
+        android:layout_width="45dp"
+        android:layout_height="45dp"
+        android:layout_marginTop="35dp"
+        android:layout_marginEnd="10dp"
+        android:src="@drawable/iconquestion"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:ignore="MissingConstraints" />
+
+    <ImageView
+        android:id="@+id/ivLogin2"
+        android:layout_width="45dp"
+        android:layout_height="45dp"
+        android:layout_marginTop="35dp"
+        android:layout_marginEnd="20dp"
+        android:src="@drawable/iconuser"
+        app:layout_constraintEnd_toStartOf="@+id/ivHelp2"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:ignore="MissingConstraints" />
+
+    <ImageView
+        android:id="@+id/ivProfilePhoto"
+        android:contentDescription="@string/description_user_14"
+        android:layout_width="45dp"
+        android:layout_height="45dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="35dp"
+        android:src="@drawable/microprofile"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.google.android.material.textfield.TextInputEditText
+        android:id="@+id/etxtSearch"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="35dp"
+        android:backgroundTint="#f7d31b"
+        app:layout_constraintStart_toEndOf="@+id/ivProfilePhoto"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/txtvName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="28dp"
+        android:text="@string/name"
+        android:textSize="24sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/ivProfilePhoto" />
+
+    <TextView
+        android:id="@+id/txtvWelcome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="10dp"
+        android:text="@string/welcome_page"
+        android:textSize="16sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/txtvName" />
+
+    <TextView
+        android:id="@+id/txtvName3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="25dp"
+        android:text="@string/suggestions"
+        android:textSize="16sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btnClick1" />
+
+    <TextView
+        android:id="@+id/txtvBottom"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginBottom="35dp"
+        android:text="@string/details"
+        android:textSize="16sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <ImageView
+        android:id="@+id/ivFriend"
+        android:contentDescription="@string/description_user_1"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="20dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/txtvWelcome"
+        android:src="@drawable/friend1" />
+
+    <ImageView
+        android:id="@+id/ivFriend2"
+        android:contentDescription="@string/description_user_2"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_marginStart="30dp"
+        android:layout_marginTop="20dp"
+        app:layout_constraintStart_toEndOf="@+id/ivFriend"
+        app:layout_constraintTop_toBottomOf="@+id/txtvWelcome"
+        android:src="@drawable/friend2" />
+
+    <ImageView
+        android:id="@+id/ivFriend3"
+        android:contentDescription="@string/description_user_3"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_marginStart="30dp"
+        android:layout_marginTop="20dp"
+        app:layout_constraintStart_toEndOf="@+id/ivFriend2"
+        app:layout_constraintTop_toBottomOf="@+id/txtvWelcome"
+        android:src="@drawable/friend3" />
+
+    <Button
+        android:id="@+id/btnClick1"
+        android:layout_width="100dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="#f7d31b"
+        android:text="@string/click"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/ivFriend" />
+
+    <Button
+        android:id="@+id/btnClick"
+        android:layout_width="100dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="30dp"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="#f7d31b"
+        android:text="@string/click"
+        app:layout_constraintStart_toEndOf="@+id/btnClick1"
+        app:layout_constraintTop_toBottomOf="@+id/ivFriend" />
+
+    <Button
+        android:id="@+id/btnClick2"
+        android:layout_width="100dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="160dp"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="#f7d31b"
+        android:text="@string/click"
+        app:layout_constraintStart_toEndOf="@+id/btnClick1"
+        app:layout_constraintTop_toBottomOf="@+id/ivFriend" />
+
+    <ImageView
+        android:id="@+id/ivSuggest"
+        android:contentDescription="@string/description_user_4"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="15dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/txtvName3"
+        android:src="@drawable/friend4" />
+
+    <ImageView
+        android:id="@+id/ivSuggest1"
+        android:contentDescription="@string/description_user_5"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_marginStart="30dp"
+        android:layout_marginTop="15dp"
+        app:layout_constraintStart_toEndOf="@+id/ivSuggest"
+        app:layout_constraintTop_toBottomOf="@+id/txtvName3"
+        android:src="@drawable/friend5" />
+
+    <ImageView
+        android:id="@+id/ivSuggest2"
+        android:contentDescription="@string/description_user_6"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_marginStart="30dp"
+        android:layout_marginTop="15dp"
+        android:src="@drawable/friend6"
+        app:layout_constraintStart_toEndOf="@+id/ivSuggest1"
+        app:layout_constraintTop_toBottomOf="@+id/txtvName3" />
+
+    <RadioGroup
+        android:id="@+id/rgCity"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="15dp"
+        android:orientation="vertical"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/ivSuggest">
+
+        <RadioButton
+            android:id="@+id/radioMoscow"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:buttonTint="@android:color/holo_orange_light"
+            android:minHeight="20dp"
+            android:padding="12dp"
+            android:text="@string/moscow"
+            android:textColorLink="#F5D11B"
+            android:textSize="14sp" />
+
+        <RadioButton
+            android:id="@+id/radioSaintPetersburg"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:minHeight="10dp"
+            android:padding="12dp"
+            android:text="@string/spb"
+            android:textSize="14sp" />
+
+        <RadioButton
+            android:id="@+id/radioNovosibirsk"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:minHeight="20dp"
+            android:padding="12dp"
+            android:text="@string/novosibirsk"
+            android:textSize="14sp" />
+
+        <RadioButton
+            android:id="@+id/radioVladivostok"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:minHeight="20dp"
+            android:padding="12dp"
+            android:text="@string/vladivostok"
+            android:textSize="14sp" />
+
+    </RadioGroup>
+
+    <ImageView
+        android:id="@+id/imageView8"
+        android:contentDescription="@string/description_tree"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginBottom="10dp"
+        app:layout_constraintBottom_toTopOf="@+id/txtvBottom"
+        app:layout_constraintStart_toStartOf="parent"
+        android:src="@drawable/phone" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.pr7homyakovpr23102">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/appname"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Pr7HomyakovPr23102">
+
+        <!-- Экран 1: Регистрация (главный) -->
+        <activity
+            android:name=".RegistrationActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Экран 2: Главная -->
+        <activity
+            android:name=".MainActivity"
+            />
+
+        <!-- Экран 3: Список пользователей -->
+        <activity
+            android:name=".UsersListActivity"
+           />
+
+    </application>
+
+</manifest>
